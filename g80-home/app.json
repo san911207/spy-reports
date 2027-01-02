@@ -1,0 +1,2 @@
+{"id":"myg80","name":"My G80","version":1,"exec":"bin/myg80","icon":"data/icon.png",
+ "protocol":"g80app/1","resident":false,"min_free_mb":30,"order":1,"lang":["en"]}
